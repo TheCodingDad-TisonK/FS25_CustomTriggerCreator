@@ -1,7 +1,7 @@
 # Repository Traffic Dashboard
 
-**Last updated:** 2026-11-20T00:59:29Z
-**Days tracked:** 178 | **Download snapshots:** 385 (hourly)
+**Last updated:** 2026-11-22T00:52:51Z
+**Days tracked:** 179 | **Download snapshots:** 386 (hourly)
 
 ---
 
@@ -11,10 +11,10 @@
 
 | Metric | 14-Day Total | Unique |
 |--------|-------------|--------|
-| Page Views | 87 | 76 |
-| Git Clones | 167 | 62 |
+| Page Views | 39 | 23 |
+| Git Clones | 164 | 59 |
 
-> **Engagement:** 1.1 pages per visitor (14-day avg)
+> **Engagement:** 1.6 pages per visitor (14-day avg)
 
 ---
 
@@ -30,9 +30,9 @@
 
 ![Conversion](charts/conversion.png)
 
-> **14-day conversion:** 164 of 76 visitors cloned or downloaded (**215.7%**)
+> **14-day conversion:** 161 of 23 visitors cloned or downloaded (**700.0%**)
 >
-> Unique cloners: 62 | Release downloads: 102
+> Unique cloners: 59 | Release downloads: 102
 
 ---
 
@@ -43,8 +43,8 @@
 | Channel | Count |
 |---------|-------|
 | Zip Downloads | 102 |
-| Git Clones (14-day) | 167 |
-| **Total Acquisitions** | **269** |
+| Git Clones (14-day) | 164 |
+| **Total Acquisitions** | **266** |
 
 ---
 
@@ -54,10 +54,10 @@
 
 | Source | Views | Unique |
 |--------|-------|--------|
-| aocr.org | 61 | 61 |
-| github.com | 11 | 5 |
+| github.com | 15 | 8 |
 | Google | 2 | 2 |
 | Bing | 1 | 1 |
+| kingmods.net | 1 | 1 |
 
 ---
 
@@ -77,16 +77,14 @@
 
 | Page | Views | Unique |
 |------|-------|--------|
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator` | 19 | 11 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues/15` | 7 | 7 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases/tag/v1.1.0.0` | 4 | 4 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues/20` | 3 | 3 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/tree/main/.github` | 3 | 3 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/tree/main/tools` | 3 | 3 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/commit/302dcb9f42088775f8bd6e82400cd17438784de5` | 2 | 2 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/commit/4086c31a143d15c78a0ae1da4c242b67be96f7c8` | 2 | 2 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/commit/5a4b0eba858dcac76dd652c27382b35c801ba8cf` | 2 | 2 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/commit/9597623e43148d0b0ff75ef0aebd57b54a941083` | 2 | 2 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator` | 28 | 17 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases/tag/v1.1.0.0` | 3 | 3 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/blob/main/docs/screenshots/ctc_new1.png` | 2 | 2 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases` | 2 | 2 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/blob/main/icon.dds` | 1 | 1 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues/20` | 1 | 1 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues/8` | 1 | 1 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/tree/main/.claude` | 1 | 1 |
 
 ---
 
