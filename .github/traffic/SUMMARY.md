@@ -1,7 +1,7 @@
 # Repository Traffic Dashboard
 
-**Last updated:** 2026-11-28T00:59:11Z
-**Days tracked:** 181 | **Download snapshots:** 388 (hourly)
+**Last updated:** 2026-12-06T18:29:01Z
+**Days tracked:** 182 | **Download snapshots:** 390 (hourly)
 
 ---
 
@@ -11,10 +11,10 @@
 
 | Metric | 14-Day Total | Unique |
 |--------|-------------|--------|
-| Page Views | 26 | 15 |
-| Git Clones | 133 | 54 |
+| Page Views | 11 | 8 |
+| Git Clones | 87 | 36 |
 
-> **Engagement:** 1.7 pages per visitor (14-day avg)
+> **Engagement:** 1.3 pages per visitor (14-day avg)
 
 ---
 
@@ -30,9 +30,9 @@
 
 ![Conversion](charts/conversion.png)
 
-> **14-day conversion:** 156 of 15 visitors cloned or downloaded (**1040.0%**)
+> **14-day conversion:** 139 of 8 visitors cloned or downloaded (**1737.5%**)
 >
-> Unique cloners: 54 | Release downloads: 102
+> Unique cloners: 36 | Release downloads: 103
 
 ---
 
@@ -42,9 +42,9 @@
 
 | Channel | Count |
 |---------|-------|
-| Zip Downloads | 102 |
-| Git Clones (14-day) | 133 |
-| **Total Acquisitions** | **235** |
+| Zip Downloads | 103 |
+| Git Clones (14-day) | 87 |
+| **Total Acquisitions** | **190** |
 
 ---
 
@@ -54,9 +54,7 @@
 
 | Source | Views | Unique |
 |--------|-------|--------|
-| github.com | 10 | 6 |
-| Google | 3 | 3 |
-| kingmods.net | 1 | 1 |
+| Google | 5 | 4 |
 
 ---
 
@@ -76,11 +74,11 @@
 
 | Page | Views | Unique |
 |------|-------|--------|
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator` | 20 | 14 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases` | 2 | 2 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator` | 6 | 5 |
 | `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/blob/main/README.md` | 1 | 1 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/blob/main/docs/screenshots/ctc_new1.png` | 1 | 1 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases/tag/v1.1.0.0` | 1 | 1 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues` | 1 | 1 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues/20` | 1 | 1 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases` | 1 | 1 |
 | `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/tree/main/.claude` | 1 | 1 |
 
 ---

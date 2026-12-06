@@ -3665,5 +3665,12 @@
       "count": 1,
       "uniques": 1
     }
+  ],
+  "2026-12-06": [
+    {
+      "referrer": "Google",
+      "count": 5,
+      "uniques": 4
+    }
   ]
 }

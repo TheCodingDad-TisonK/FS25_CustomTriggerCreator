@@ -1540,5 +1540,59 @@
     "views_unique": 0,
     "clones_total": 5,
     "clones_unique": 3
+  },
+  "2026-11-27": {
+    "views_total": 0,
+    "views_unique": 0,
+    "clones_total": 3,
+    "clones_unique": 2
+  },
+  "2026-11-28": {
+    "views_total": 0,
+    "views_unique": 0,
+    "clones_total": 6,
+    "clones_unique": 2
+  },
+  "2026-11-29": {
+    "views_total": 0,
+    "views_unique": 0,
+    "clones_total": 16,
+    "clones_unique": 9
+  },
+  "2026-11-30": {
+    "views_total": 0,
+    "views_unique": 0,
+    "clones_total": 2,
+    "clones_unique": 1
+  },
+  "2026-12-01": {
+    "views_total": 0,
+    "views_unique": 0,
+    "clones_total": 15,
+    "clones_unique": 10
+  },
+  "2026-12-02": {
+    "views_total": 1,
+    "views_unique": 1,
+    "clones_total": 2,
+    "clones_unique": 1
+  },
+  "2026-12-03": {
+    "views_total": 1,
+    "views_unique": 1,
+    "clones_total": 2,
+    "clones_unique": 2
+  },
+  "2026-12-04": {
+    "views_total": 1,
+    "views_unique": 1,
+    "clones_total": 2,
+    "clones_unique": 1
+  },
+  "2026-12-05": {
+    "views_total": 4,
+    "views_unique": 3,
+    "clones_total": 4,
+    "clones_unique": 2
   }
 }
