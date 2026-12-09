@@ -1,7 +1,7 @@
 # Repository Traffic Dashboard
 
-**Last updated:** 2026-12-07T00:52:49Z
-**Days tracked:** 183 | **Download snapshots:** 391 (hourly)
+**Last updated:** 2026-12-09T06:21:16Z
+**Days tracked:** 184 | **Download snapshots:** 393 (hourly)
 
 ---
 
@@ -11,10 +11,10 @@
 
 | Metric | 14-Day Total | Unique |
 |--------|-------------|--------|
-| Page Views | 11 | 8 |
-| Git Clones | 87 | 36 |
+| Page Views | 12 | 10 |
+| Git Clones | 93 | 39 |
 
-> **Engagement:** 1.3 pages per visitor (14-day avg)
+> **Engagement:** 1.2 pages per visitor (14-day avg)
 
 ---
 
@@ -30,9 +30,9 @@
 
 ![Conversion](charts/conversion.png)
 
-> **14-day conversion:** 139 of 8 visitors cloned or downloaded (**1737.5%**)
+> **14-day conversion:** 143 of 10 visitors cloned or downloaded (**1430.0%**)
 >
-> Unique cloners: 36 | Release downloads: 103
+> Unique cloners: 39 | Release downloads: 104
 
 ---
 
@@ -42,9 +42,9 @@
 
 | Channel | Count |
 |---------|-------|
-| Zip Downloads | 103 |
-| Git Clones (14-day) | 87 |
-| **Total Acquisitions** | **190** |
+| Zip Downloads | 104 |
+| Git Clones (14-day) | 93 |
+| **Total Acquisitions** | **197** |
 
 ---
 
@@ -54,7 +54,8 @@
 
 | Source | Views | Unique |
 |--------|-------|--------|
-| Google | 5 | 4 |
+| Google | 6 | 5 |
+| kingmods.net | 1 | 1 |
 
 ---
 
@@ -74,12 +75,11 @@
 
 | Page | Views | Unique |
 |------|-------|--------|
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator` | 6 | 5 |
+| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator` | 8 | 7 |
 | `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/blob/main/README.md` | 1 | 1 |
 | `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues` | 1 | 1 |
 | `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/issues/20` | 1 | 1 |
 | `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/releases` | 1 | 1 |
-| `/TheCodingDad-TisonK/FS25_CustomTriggerCreator/tree/main/.claude` | 1 | 1 |
 
 ---
 
